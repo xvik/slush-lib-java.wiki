@@ -16,6 +16,7 @@ Yeoman version is an evolution of this generator (which was initially planned as
 * Added global gradle properties validation: generator now prints warning if some configurations are not set (bintray user, sonatype user). 
 * Adds executiable flag to gradlew automatically (*nix)
 * Removed sun_checks.xml checkstyle config, because it was removed from checkstyle distribution.
+* Documentation refactored
 * Anonymous usage statistics (with [insight](https://github.com/yeoman/insight))
  
 ### Migration guide
